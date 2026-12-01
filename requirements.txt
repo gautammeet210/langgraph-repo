@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+streamlit
+requests
+python-dotenv
+langchain
+langchain-openai
+langchain-groq
+langchain-community
+langgraph
+pymupdf
+docx2txt
+duckduckgo-search
+duckdb
+pandas
+openpyxl
